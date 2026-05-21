@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi there, my name is Muhamad Faiz Abdillah
+
+- I'm currently learning Web Dev at SMKN 1 Bawang
 
 <!--
 **faizabdillahh/faizabdillahh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
